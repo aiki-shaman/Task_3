@@ -52,6 +52,7 @@ public class RegisterPage {
         driver.findElement(loginLink).click();
     }
 
+    @Step("Check password error is displayed")
     public boolean isPasswordErrorDisplayed() {
         return driver.findElement(passwordError).isDisplayed();
     }

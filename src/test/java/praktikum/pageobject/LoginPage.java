@@ -57,6 +57,7 @@ public class LoginPage {
         wait.until(ExpectedConditions.elementToBeClickable(forgotPasswordLink)).click();
     }
 
+    @Step("Check login button is displayed")
     public boolean isLoginButtonDisplayed() {
         return wait.until(
                 ExpectedConditions.visibilityOfElementLocated(loginButton)

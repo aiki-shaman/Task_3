@@ -37,6 +37,7 @@ public class AccountPage {
         wait.until(ExpectedConditions.elementToBeClickable(stellarBurgersLogo)).click();
     }
 
+    @Step("Check logout button is displayed")
     public boolean isLogoutButtonDisplayed() {
         return wait.until(
                 ExpectedConditions.visibilityOfElementLocated(logoutButton)

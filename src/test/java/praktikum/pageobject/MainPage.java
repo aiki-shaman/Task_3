@@ -69,20 +69,24 @@ public class MainPage {
         wait.until(ExpectedConditions.elementToBeClickable(fillingsTab)).click();
     }
 
+    @Step("Check order button is displayed")
     public boolean isOrderButtonDisplayed() {
         return wait.until(
                 ExpectedConditions.visibilityOfElementLocated(orderButton)
         ).isDisplayed();
     }
 
+    @Step("Check buns tab is selected")
     public boolean isBunsTabSelected() {
         return waitUntilTabSelected(bunsTab);
     }
 
+    @Step("Check sauces tab is selected")
     public boolean isSaucesTabSelected() {
         return waitUntilTabSelected(saucesTab);
     }
 
+    @Step("Check fillings tab is selected")
     public boolean isFillingsTabSelected() {
         return waitUntilTabSelected(fillingsTab);
     }

@@ -22,10 +22,10 @@ public class RegistrationTest extends BaseTest {
         RegisterPage registerPage = new RegisterPage(driver);
         registerPage.register(name, email, password);
 
-        assertTrue(loginPage.isLoginButtonDisplayed());
-
         Response response = userApi.loginUser(email, password);
         accessToken = response.path("accessToken");
+
+        assertTrue(loginPage.isLoginButtonDisplayed());
     }
 
     @Test
